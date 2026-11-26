@@ -3,9 +3,6 @@ description: "Windows、Linux、macOS で発生した ECHO の不具合を報告
 title: "[Bug] "
 labels: ["bug"]
 body:
-  - type: markdown
-    attributes:
-      value: "投稿前に[既存の報告を検索](https://github.com/Moekotori/echoissues/issues?q=)し、同じ不具合がないか確認してください。タイトルには問題の概要を記入してください。"
   - type: dropdown
     id: os
     attributes:
@@ -17,40 +14,8 @@ body:
         - macOS
     validations:
       required: true
-  - type: input
-    id: echo-version
-    attributes:
-      label: "ECHO のバージョン"
-      description: "正確なバージョンを記入してください。テスト版の場合は、分かる範囲でブランチ名やビルド番号も記入してください。"
-    validations:
-      required: true
-  - type: input
-    id: environment
-    attributes:
-      label: "OS のバージョンとインストール方法"
-      placeholder: "例：Windows 11 24H2、Steam ベータブランチ"
   - type: textarea
     id: actual-behavior
     attributes:
-      label: "実際の動作"
-      description: "発生した症状を記入してください。エラーメッセージが表示された場合は、その内容も記入してください。"
-    validations:
-      required: true
-  - type: textarea
-    id: steps-to-reproduce
-    attributes:
-      label: "再現手順"
-      description: "不具合が発生するまでの操作を順番に記入してください。毎回発生しない場合は、発生頻度も記入してください。"
-    validations:
-      required: true
-  - type: textarea
-    id: expected-behavior
-    attributes:
-      label: "期待する動作"
-    validations:
-      required: true
-  - type: textarea
-    id: evidence
-    attributes:
-      label: "ログ・診断レポート・スクリーンショット"
-      description: "関連するログを貼り付けるか、診断レポート、スクリーンショット、画面録画を添付してください。投稿前にアカウント情報、秘密鍵、非公開のファイルパスを削除してください。"
+      label: "どんな不具合が起きましたか？"
+      description: "不具合を簡単に説明してください。スクリーンショットがあれば下に添付してください。"
