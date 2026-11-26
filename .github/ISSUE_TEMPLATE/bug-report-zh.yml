@@ -1,0 +1,56 @@
+name: "Bug 反馈（简体中文）"
+description: "反馈 ECHO 在 Windows、Linux 或 macOS 上遇到的 Bug。"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "提交前请[搜索已有反馈](https://github.com/Moekotori/echoissues/issues?q=)，避免重复提交。请给问题起一个能说明故障的标题。"
+  - type: dropdown
+    id: os
+    attributes:
+      label: "操作系统"
+      description: "选择出现问题的操作系统。"
+      options:
+        - Windows
+        - Linux
+        - macOS
+    validations:
+      required: true
+  - type: input
+    id: echo-version
+    attributes:
+      label: "ECHO 版本"
+      description: "填写完整版本号。如使用测试版，也请注明分支或构建号。"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "系统版本与安装方式"
+      placeholder: "例如 Windows 11 24H2，Steam 测试分支"
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: "实际表现"
+      description: "描述出现的问题，并附上看到的错误提示。"
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: "复现步骤"
+      description: "按顺序写出触发问题的操作。如果是偶发问题，请说明出现频率。"
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: "预期表现"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "日志、诊断报告和截图"
+      description: "可粘贴相关日志，或附上诊断报告、截图或录屏。提交前请移除账号、密钥和私人路径。"

@@ -1,0 +1,56 @@
+name: "Bug report (English)"
+description: "Report an ECHO bug on Windows, Linux, or macOS."
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "[Search existing issues](https://github.com/Moekotori/echoissues/issues?q=) before posting to avoid duplicates. Use a title that describes the problem."
+  - type: dropdown
+    id: os
+    attributes:
+      label: "Operating system"
+      description: "Select the operating system where the bug occurred."
+      options:
+        - Windows
+        - Linux
+        - macOS
+    validations:
+      required: true
+  - type: input
+    id: echo-version
+    attributes:
+      label: "ECHO version"
+      description: "Enter the full version. For a test release, include the branch or build number if available."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "OS version and installation method"
+      placeholder: "For example, Windows 11 24H2, Steam beta branch"
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: "Actual behavior"
+      description: "Describe what happened and include any error message you saw."
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: "Steps to reproduce"
+      description: "List the steps in order. If the problem is intermittent, say how often it occurs."
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: "Expected behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Logs, diagnostic reports, and screenshots"
+      description: "Paste relevant logs or attach a diagnostic report, screenshot, or recording. Remove account details, secret keys, and private paths before posting."
