@@ -1,0 +1,22 @@
+name: "Feature request (English)"
+description: "Suggest a new feature or improvement for ECHO."
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Applicable platforms"
+      multiple: true
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Android
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "What would you like to add or improve?"
+      description: "Describe the problem you want to solve and how you would like the feature to work."
+    validations:
+      required: true

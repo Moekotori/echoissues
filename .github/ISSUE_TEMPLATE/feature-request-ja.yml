@@ -1,0 +1,22 @@
+name: "機能提案（日本語）"
+description: "ECHO の新機能や既存機能の改善を提案します。"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "対象プラットフォーム"
+      multiple: true
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Android
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "どのような機能の追加や改善を希望しますか？"
+      description: "解決したいことと、その機能に期待する動作を教えてください。"
+    validations:
+      required: true

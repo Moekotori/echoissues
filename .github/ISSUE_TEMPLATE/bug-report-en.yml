@@ -1,5 +1,5 @@
 name: "Bug report (English)"
-description: "Report an ECHO bug on Windows, Linux, or macOS."
+description: "Report an ECHO bug on Windows, Linux, macOS, or Android."
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -12,6 +12,7 @@ body:
         - Windows
         - Linux
         - macOS
+        - Android
     validations:
       required: true
   - type: textarea
