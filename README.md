@@ -9,6 +9,7 @@
 | Steam 商店 | [ECHO](https://store.steampowered.com/app/5105090/) |
 | Microsoft Store 微软商店 | [ECHO Music Player Standard](https://apps.microsoft.com/detail/9n1gc9l1dlbd) |
 | QQ 交流群 / QQ group | [1053560752 · 点击加群](https://qm.qq.com/q/YpKcprqj60) |
+| Discord 社区 / Discord server | [ECHO Discord](https://discord.gg/g7v4WMRq3K) |
 | 开发者邮箱 / Developer email / 開発者メール | [nyafairy233@gmail.com](mailto:nyafairy233@gmail.com) |
 
 ## 提交反馈 · Report an issue · フィードバック
