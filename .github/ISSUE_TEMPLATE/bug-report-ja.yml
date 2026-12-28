@@ -3,6 +3,10 @@ description: "Windows、Linux、macOS、Android で発生した ECHO の不具�
 title: "[Bug] "
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **Steam ワークショップのプラグインに関する不具合や要望は、プラグインの作者に直接お寄せください。** ここでは ECHO 本体に関する報告を受け付けています。プラグイン向けに新しい API の公開を希望する場合は、こちらで機能提案をお送りください。
   - type: dropdown
     id: os
     attributes:

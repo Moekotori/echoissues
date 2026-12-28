@@ -3,6 +3,10 @@ description: "Suggest a new feature or improvement for ECHO."
 title: "[Feature] "
 labels: ["enhancement"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **Please send Steam Workshop plugin bug reports and feature requests directly to the plugin author.** This tracker covers ECHO itself. If you need ECHO to expose a new API for plugins, submit a feature request here.
   - type: dropdown
     id: platform
     attributes:

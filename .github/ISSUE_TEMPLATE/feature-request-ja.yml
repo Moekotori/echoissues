@@ -3,6 +3,10 @@ description: "ECHO の新機能や既存機能の改善を提案します。"
 title: "[Feature] "
 labels: ["enhancement"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **Steam ワークショップのプラグインに関する不具合や要望は、プラグインの作者に直接お寄せください。** ここでは ECHO 本体に関する報告を受け付けています。プラグイン向けに新しい API の公開を希望する場合は、こちらで機能提案をお送りください。
   - type: dropdown
     id: platform
     attributes:

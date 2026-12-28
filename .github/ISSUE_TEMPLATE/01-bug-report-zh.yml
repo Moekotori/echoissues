@@ -3,6 +3,10 @@ description: "反馈 ECHO 在 Windows、Linux、macOS 或 Android 上遇到的 B
 title: "[Bug] "
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **请勿在这里反馈任何创意工坊插件问题。** 插件问题不属于 ECHO 本体，请直接向插件作者反馈。若希望 ECHO 为插件开放新接口，欢迎在这里提交功能建议。
   - type: dropdown
     id: os
     attributes:
